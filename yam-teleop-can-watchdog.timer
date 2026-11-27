@@ -1,0 +1,11 @@
+[Unit]
+Description=Check Jarvis CAN interfaces periodically
+
+[Timer]
+OnStartupSec=15
+OnUnitInactiveSec=5
+AccuracySec=1
+Unit=yam-teleop-can-watchdog.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,9 @@
+[Unit]
+Description=Jarvis idle-only CAN interface watchdog
+After=yam-teleop-agent.service
+
+[Service]
+Type=oneshot
+ExecStart=/home/rizon/yam-teleop/current/.venv/bin/python /home/rizon/yam-teleop/tools/can_watchdog.py
+TimeoutStartSec=40
+UMask=0077
